@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-novate | Student Resources</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fa;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+    .search-box {
+      margin: 1rem;
+      text-align: center;
+    }
+    .search-box input {
+      width: 90%;
+      max-width: 400px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+    }
+    .materials {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1rem;
+      padding: 1rem;
+    }
+    .card {
+      background: white;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    .card a {
+      display: inline-block;
+      text-decoration: none;
+      background: #3498db;
+      color: white;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+    .card a:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📚 e-novate</h1>
+    <p>Past Questions • PDFs • Flashcards</p>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search for materials...">
+  </div>
+
+  <section class="materials" id="materialsList">
+    <!-- Course materials (add your PDFs into the "materials" folder) -->
+
+    <div class="card" data-title="GST Igbo 100lv">
+      <h3>GST - Igbo 100lv</h3>
+      <a href="materials/gst-igbo-100lv.pdf" target="_blank">Download</a>
+    </div>
+
+    <div class="card" data-title="Medical Genetics 100lv">
+      <h3>Medical Genetics 100lv
